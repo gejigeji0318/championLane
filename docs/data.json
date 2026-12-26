@@ -1,48 +1,48 @@
 {
- "updated_at": "2026-12-25T01:11:45+00:00",
+ "updated_at": "2026-12-26T01:00:45+00:00",
  "source": "OP.GG (https://op.gg)",
  "scope": "日本サーバー・全ランク帯",
  "champions": [
   {
    "name": "aatrox",
    "main": "top",
-   "rate": 8.33,
+   "rate": 8.36,
    "rates": {
-    "top": 8.33,
-    "jungle": 0.95
+    "top": 8.36,
+    "jungle": 0.94
    }
   },
   {
    "name": "ahri",
    "main": "mid",
-   "rate": 13.65,
+   "rate": 13.68,
    "rates": {
-    "mid": 13.65
+    "mid": 13.68
    }
   },
   {
    "name": "akali",
    "main": "mid",
-   "rate": 8.83,
+   "rate": 8.77,
    "rates": {
-    "top": 1.51,
-    "mid": 8.83
+    "top": 1.52,
+    "mid": 8.77
    }
   },
   {
    "name": "akshan",
    "main": "mid",
-   "rate": 2.2,
+   "rate": 2.17,
    "rates": {
-    "mid": 2.2
+    "mid": 2.17
    }
   },
   {
    "name": "alistar",
    "main": "support",
-   "rate": 6.26,
+   "rate": 6.24,
    "rates": {
-    "support": 6.26
+    "support": 6.24
    }
   },
   {
@@ -51,24 +51,24 @@
    "rate": 5.75,
    "rates": {
     "top": 5.75,
-    "jungle": 0.74
+    "jungle": 0.73
    }
   },
   {
    "name": "amumu",
    "main": "jungle",
-   "rate": 2.32,
+   "rate": 2.34,
    "rates": {
-    "jungle": 2.32,
-    "support": 0.62
+    "jungle": 2.34,
+    "support": 0.63
    }
   },
   {
    "name": "anivia",
    "main": "mid",
-   "rate": 2.1,
+   "rate": 2.09,
    "rates": {
-    "mid": 2.1,
+    "mid": 2.09,
     "support": 0.52
    }
   },
@@ -83,51 +83,51 @@
   {
    "name": "aphelios",
    "main": "adc",
-   "rate": 7.56,
+   "rate": 7.53,
    "rates": {
-    "adc": 7.56
+    "adc": 7.53
    }
   },
   {
    "name": "ashe",
    "main": "adc",
-   "rate": 9.38,
+   "rate": 9.39,
    "rates": {
-    "adc": 9.38
+    "adc": 9.39
    }
   },
   {
    "name": "aurelionsol",
    "main": "mid",
-   "rate": 2.76,
+   "rate": 2.75,
    "rates": {
-    "mid": 2.76,
-    "adc": 1.05
+    "mid": 2.75,
+    "adc": 1.04
    }
   },
   {
    "name": "aurora",
    "main": "mid",
-   "rate": 3.08,
+   "rate": 3.07,
    "rates": {
-    "top": 0.58,
-    "mid": 3.08
+    "top": 0.59,
+    "mid": 3.07
    }
   },
   {
    "name": "azir",
    "main": "mid",
-   "rate": 1.61,
+   "rate": 1.63,
    "rates": {
-    "mid": 1.61
+    "mid": 1.63
    }
   },
   {
    "name": "bard",
    "main": "support",
-   "rate": 1.95,
+   "rate": 1.93,
    "rates": {
-    "support": 1.95
+    "support": 1.93
    }
   },
   {
@@ -149,78 +149,78 @@
   {
    "name": "brand",
    "main": "support",
-   "rate": 2.39,
+   "rate": 2.38,
    "rates": {
-    "mid": 0.92,
+    "mid": 0.91,
     "adc": 0.57,
-    "support": 2.39
+    "support": 2.38
    }
   },
   {
    "name": "braum",
    "main": "support",
-   "rate": 4.18,
+   "rate": 4.19,
    "rates": {
-    "support": 4.18
+    "support": 4.19
    }
   },
   {
    "name": "briar",
    "main": "jungle",
-   "rate": 5.13,
+   "rate": 5.12,
    "rates": {
-    "jungle": 5.13
+    "jungle": 5.12
    }
   },
   {
    "name": "caitlyn",
    "main": "adc",
-   "rate": 10.54,
+   "rate": 10.52,
    "rates": {
-    "adc": 10.54
+    "adc": 10.52
    }
   },
   {
    "name": "camille",
    "main": "top",
-   "rate": 3.19,
+   "rate": 3.18,
    "rates": {
-    "top": 3.19,
+    "top": 3.18,
     "support": 1.16
    }
   },
   {
    "name": "cassiopeia",
    "main": "mid",
-   "rate": 1.0,
+   "rate": 1.01,
    "rates": {
-    "mid": 1.0
+    "mid": 1.01
    }
   },
   {
    "name": "chogath",
    "main": "jungle",
-   "rate": 6.43,
+   "rate": 6.42,
    "rates": {
-    "top": 2.81,
-    "jungle": 6.43
+    "top": 2.83,
+    "jungle": 6.42
    }
   },
   {
    "name": "corki",
    "main": "adc",
-   "rate": 4.58,
+   "rate": 4.59,
    "rates": {
-    "adc": 4.58
+    "adc": 4.59
    }
   },
   {
    "name": "darius",
    "main": "top",
-   "rate": 8.51,
+   "rate": 8.49,
    "rates": {
-    "top": 8.51,
-    "jungle": 2.16
+    "top": 8.49,
+    "jungle": 2.18
    }
   },
   {
@@ -235,53 +235,53 @@
   {
    "name": "draven",
    "main": "adc",
-   "rate": 1.81,
+   "rate": 1.82,
    "rates": {
-    "adc": 1.81
+    "adc": 1.82
    }
   },
   {
    "name": "drmundo",
    "main": "top",
-   "rate": 5.01,
+   "rate": 5.0,
    "rates": {
-    "top": 5.01,
+    "top": 5.0,
     "jungle": 1.14
    }
   },
   {
    "name": "ekko",
    "main": "mid",
-   "rate": 4.16,
+   "rate": 4.17,
    "rates": {
     "jungle": 2.71,
-    "mid": 4.16
+    "mid": 4.17
    }
   },
   {
    "name": "elise",
    "main": "jungle",
-   "rate": 1.17,
+   "rate": 1.16,
    "rates": {
-    "jungle": 1.17,
-    "support": 0.82
+    "jungle": 1.16,
+    "support": 0.84
    }
   },
   {
    "name": "evelynn",
    "main": "jungle",
-   "rate": 3.15,
+   "rate": 3.16,
    "rates": {
-    "jungle": 3.15
+    "jungle": 3.16
    }
   },
   {
    "name": "ezreal",
    "main": "adc",
-   "rate": 13.8,
+   "rate": 13.82,
    "rates": {
-    "mid": 2.47,
-    "adc": 13.8
+    "mid": 2.42,
+    "adc": 13.82
    }
   },
   {
@@ -295,51 +295,51 @@
   {
    "name": "fiora",
    "main": "top",
-   "rate": 2.96,
+   "rate": 2.97,
    "rates": {
-    "top": 2.96
+    "top": 2.97
    }
   },
   {
    "name": "fizz",
    "main": "mid",
-   "rate": 3.04,
+   "rate": 3.06,
    "rates": {
-    "mid": 3.04
+    "mid": 3.06
    }
   },
   {
    "name": "galio",
    "main": "mid",
-   "rate": 7.7,
+   "rate": 7.72,
    "rates": {
-    "mid": 7.7,
-    "support": 1.46
+    "mid": 7.72,
+    "support": 1.45
    }
   },
   {
    "name": "gangplank",
    "main": "top",
-   "rate": 3.41,
+   "rate": 3.43,
    "rates": {
-    "top": 3.41
+    "top": 3.43
    }
   },
   {
    "name": "garen",
    "main": "top",
-   "rate": 9.8,
+   "rate": 9.78,
    "rates": {
-    "top": 9.8,
+    "top": 9.78,
     "mid": 1.21
    }
   },
   {
    "name": "gnar",
    "main": "top",
-   "rate": 2.95,
+   "rate": 2.97,
    "rates": {
-    "top": 2.95
+    "top": 2.97
    }
   },
   {
@@ -361,37 +361,37 @@
   {
    "name": "gwen",
    "main": "top",
-   "rate": 4.66,
+   "rate": 4.65,
    "rates": {
-    "top": 4.66,
-    "jungle": 2.05,
+    "top": 4.65,
+    "jungle": 2.03,
     "mid": 0.59
    }
   },
   {
    "name": "hecarim",
    "main": "jungle",
-   "rate": 2.39,
+   "rate": 2.38,
    "rates": {
-    "jungle": 2.39
+    "jungle": 2.38
    }
   },
   {
    "name": "heimerdinger",
    "main": "top",
-   "rate": 2.11,
+   "rate": 2.13,
    "rates": {
-    "top": 2.11,
+    "top": 2.13,
     "mid": 0.86
    }
   },
   {
    "name": "hwei",
    "main": "mid",
-   "rate": 6.23,
+   "rate": 6.19,
    "rates": {
-    "mid": 6.23,
-    "adc": 0.89
+    "mid": 6.19,
+    "adc": 0.9
    }
   },
   {
@@ -414,9 +414,9 @@
   {
    "name": "ivern",
    "main": "jungle",
-   "rate": 1.14,
+   "rate": 1.13,
    "rates": {
-    "jungle": 1.14
+    "jungle": 1.13
    }
   },
   {
@@ -430,60 +430,60 @@
   {
    "name": "jarvaniv",
    "main": "jungle",
-   "rate": 4.96,
+   "rate": 4.98,
    "rates": {
-    "jungle": 4.96
+    "jungle": 4.98
    }
   },
   {
    "name": "jax",
    "main": "top",
-   "rate": 5.07,
+   "rate": 5.06,
    "rates": {
-    "top": 5.07,
-    "jungle": 1.3
+    "top": 5.06,
+    "jungle": 1.29
    }
   },
   {
    "name": "jayce",
    "main": "top",
-   "rate": 2.73,
+   "rate": 2.72,
    "rates": {
-    "top": 2.73,
-    "jungle": 2.33,
-    "mid": 0.8
+    "top": 2.72,
+    "jungle": 2.32,
+    "mid": 0.81
    }
   },
   {
    "name": "jhin",
    "main": "adc",
-   "rate": 21.26,
+   "rate": 21.19,
    "rates": {
-    "adc": 21.26
+    "adc": 21.19
    }
   },
   {
    "name": "jinx",
    "main": "adc",
-   "rate": 9.35,
+   "rate": 9.31,
    "rates": {
-    "adc": 9.35
+    "adc": 9.31
    }
   },
   {
    "name": "kaisa",
    "main": "adc",
-   "rate": 11.2,
+   "rate": 11.15,
    "rates": {
-    "adc": 11.2
+    "adc": 11.15
    }
   },
   {
    "name": "kalista",
    "main": "adc",
-   "rate": 1.81,
+   "rate": 1.8,
    "rates": {
-    "adc": 1.81
+    "adc": 1.8
    }
   },
   {
@@ -513,26 +513,26 @@
   {
    "name": "katarina",
    "main": "mid",
-   "rate": 4.24,
+   "rate": 4.27,
    "rates": {
-    "mid": 4.24,
+    "mid": 4.27,
     "adc": 0.53
    }
   },
   {
    "name": "kayle",
    "main": "top",
-   "rate": 2.06,
+   "rate": 2.08,
    "rates": {
-    "top": 2.06
+    "top": 2.08
    }
   },
   {
    "name": "kayn",
    "main": "jungle",
-   "rate": 6.03,
+   "rate": 6.04,
    "rates": {
-    "jungle": 6.03
+    "jungle": 6.04
    }
   },
   {
@@ -546,74 +546,74 @@
   {
    "name": "khazix",
    "main": "jungle",
-   "rate": 2.12,
+   "rate": 2.14,
    "rates": {
-    "jungle": 2.12
+    "jungle": 2.14
    }
   },
   {
    "name": "kindred",
    "main": "jungle",
-   "rate": 2.88,
+   "rate": 2.87,
    "rates": {
-    "jungle": 2.88
+    "jungle": 2.87
    }
   },
   {
    "name": "kled",
    "main": "top",
-   "rate": 1.28,
+   "rate": 1.27,
    "rates": {
-    "top": 1.28
+    "top": 1.27
    }
   },
   {
    "name": "kogmaw",
    "main": "adc",
-   "rate": 2.44,
+   "rate": 2.45,
    "rates": {
-    "adc": 2.44
+    "adc": 2.45
    }
   },
   {
    "name": "ksante",
    "main": "top",
-   "rate": 6.22,
+   "rate": 6.21,
    "rates": {
-    "top": 6.22
+    "top": 6.21
    }
   },
   {
    "name": "leblanc",
    "main": "mid",
-   "rate": 3.04,
+   "rate": 3.08,
    "rates": {
-    "mid": 3.04,
+    "mid": 3.08,
     "support": 0.65
    }
   },
   {
    "name": "leesin",
    "main": "jungle",
-   "rate": 7.84,
+   "rate": 7.91,
    "rates": {
-    "jungle": 7.84
+    "jungle": 7.91
    }
   },
   {
    "name": "leona",
    "main": "support",
-   "rate": 13.2,
+   "rate": 13.19,
    "rates": {
-    "support": 13.2
+    "support": 13.19
    }
   },
   {
    "name": "lillia",
    "main": "jungle",
-   "rate": 9.27,
+   "rate": 9.24,
    "rates": {
-    "jungle": 9.27
+    "jungle": 9.24
    }
   },
   {
@@ -627,18 +627,18 @@
   {
    "name": "locke",
    "main": "mid",
-   "rate": 3.1,
+   "rate": 3.07,
    "rates": {
     "jungle": 0.66,
-    "mid": 3.1
+    "mid": 3.07
    }
   },
   {
    "name": "lucian",
    "main": "adc",
-   "rate": 4.05,
+   "rate": 4.02,
    "rates": {
-    "adc": 4.05
+    "adc": 4.02
    }
   },
   {
@@ -652,10 +652,10 @@
   {
    "name": "lux",
    "main": "support",
-   "rate": 7.21,
+   "rate": 7.23,
    "rates": {
-    "mid": 2.03,
-    "support": 7.21
+    "mid": 2.02,
+    "support": 7.23
    }
   },
   {
@@ -665,66 +665,66 @@
    "rates": {
     "top": 7.1,
     "jungle": 1.46,
-    "mid": 1.27,
+    "mid": 1.28,
     "support": 0.81
    }
   },
   {
    "name": "malzahar",
    "main": "mid",
-   "rate": 6.9,
+   "rate": 6.91,
    "rates": {
-    "mid": 6.9
+    "mid": 6.91
    }
   },
   {
    "name": "maokai",
    "main": "support",
-   "rate": 2.9,
+   "rate": 2.91,
    "rates": {
-    "support": 2.9
+    "support": 2.91
    }
   },
   {
    "name": "masteryi",
    "main": "jungle",
-   "rate": 6.3,
+   "rate": 6.32,
    "rates": {
-    "jungle": 6.3
+    "jungle": 6.32
    }
   },
   {
    "name": "mel",
    "main": "mid",
-   "rate": 4.21,
+   "rate": 4.19,
    "rates": {
-    "mid": 4.21,
-    "adc": 3.52,
+    "mid": 4.19,
+    "adc": 3.47,
     "support": 0.74
    }
   },
   {
    "name": "milio",
    "main": "support",
-   "rate": 2.51,
+   "rate": 2.54,
    "rates": {
-    "support": 2.51
+    "support": 2.54
    }
   },
   {
    "name": "missfortune",
    "main": "adc",
-   "rate": 17.25,
+   "rate": 17.19,
    "rates": {
-    "adc": 17.25
+    "adc": 17.19
    }
   },
   {
    "name": "monkeyking",
    "main": "jungle",
-   "rate": 5.48,
+   "rate": 5.46,
    "rates": {
-    "jungle": 5.48
+    "jungle": 5.46
    }
   },
   {
@@ -738,27 +738,27 @@
   {
    "name": "morgana",
    "main": "support",
-   "rate": 5.84,
+   "rate": 5.81,
    "rates": {
-    "mid": 0.54,
-    "support": 5.84
+    "mid": 0.53,
+    "support": 5.81
    }
   },
   {
    "name": "naafiri",
    "main": "jungle",
-   "rate": 3.49,
+   "rate": 3.52,
    "rates": {
-    "jungle": 3.49,
-    "mid": 2.02
+    "jungle": 3.52,
+    "mid": 2.01
    }
   },
   {
    "name": "nami",
    "main": "support",
-   "rate": 4.53,
+   "rate": 4.52,
    "rates": {
-    "support": 4.53
+    "support": 4.52
    }
   },
   {
@@ -767,32 +767,32 @@
    "rate": 3.44,
    "rates": {
     "top": 3.44,
-    "mid": 0.95
+    "mid": 0.96
    }
   },
   {
    "name": "nautilus",
    "main": "support",
-   "rate": 19.81,
+   "rate": 19.8,
    "rates": {
-    "support": 19.81
+    "support": 19.8
    }
   },
   {
    "name": "neeko",
    "main": "support",
-   "rate": 4.3,
+   "rate": 4.28,
    "rates": {
-    "mid": 0.54,
-    "support": 4.3
+    "mid": 0.53,
+    "support": 4.28
    }
   },
   {
    "name": "nidalee",
    "main": "jungle",
-   "rate": 1.15,
+   "rate": 1.16,
    "rates": {
-    "jungle": 1.15
+    "jungle": 1.16
    }
   },
   {
@@ -806,9 +806,9 @@
   {
    "name": "nocturne",
    "main": "jungle",
-   "rate": 6.73,
+   "rate": 6.7,
    "rates": {
-    "jungle": 6.73
+    "jungle": 6.7
    }
   },
   {
@@ -822,36 +822,36 @@
   {
    "name": "olaf",
    "main": "top",
-   "rate": 3.02,
+   "rate": 3.0,
    "rates": {
-    "top": 3.02
+    "top": 3.0
    }
   },
   {
    "name": "orianna",
    "main": "mid",
-   "rate": 3.46,
+   "rate": 3.47,
    "rates": {
-    "mid": 3.46
+    "mid": 3.47
    }
   },
   {
    "name": "ornn",
    "main": "top",
-   "rate": 3.53,
+   "rate": 3.52,
    "rates": {
-    "top": 3.53
+    "top": 3.52
    }
   },
   {
    "name": "pantheon",
    "main": "support",
-   "rate": 4.56,
+   "rate": 4.57,
    "rates": {
     "top": 2.63,
-    "jungle": 1.26,
-    "mid": 1.39,
-    "support": 4.56
+    "jungle": 1.25,
+    "mid": 1.4,
+    "support": 4.57
    }
   },
   {
@@ -866,34 +866,34 @@
   {
    "name": "pyke",
    "main": "support",
-   "rate": 5.08,
+   "rate": 5.09,
    "rates": {
-    "support": 5.08
+    "support": 5.09
    }
   },
   {
    "name": "qiyana",
    "main": "jungle",
-   "rate": 2.57,
+   "rate": 2.56,
    "rates": {
-    "jungle": 2.57,
-    "mid": 1.22
+    "jungle": 2.56,
+    "mid": 1.21
    }
   },
   {
    "name": "quinn",
    "main": "jungle",
-   "rate": 0.73,
+   "rate": 0.74,
    "rates": {
-    "jungle": 0.73
+    "jungle": 0.74
    }
   },
   {
    "name": "rakan",
    "main": "support",
-   "rate": 3.3,
+   "rate": 3.29,
    "rates": {
-    "support": 3.3
+    "support": 3.29
    }
   },
   {
@@ -915,33 +915,33 @@
   {
    "name": "rell",
    "main": "support",
-   "rate": 7.5,
+   "rate": 7.49,
    "rates": {
-    "support": 7.5
+    "support": 7.49
    }
   },
   {
    "name": "renata",
    "main": "support",
-   "rate": 0.93,
+   "rate": 0.92,
    "rates": {
-    "support": 0.93
+    "support": 0.92
    }
   },
   {
    "name": "renekton",
    "main": "top",
-   "rate": 6.63,
+   "rate": 6.62,
    "rates": {
-    "top": 6.63
+    "top": 6.62
    }
   },
   {
    "name": "rengar",
    "main": "jungle",
-   "rate": 1.62,
+   "rate": 1.65,
    "rates": {
-    "jungle": 1.62
+    "jungle": 1.65
    }
   },
   {
@@ -955,9 +955,9 @@
   {
    "name": "rumble",
    "main": "top",
-   "rate": 2.18,
+   "rate": 2.17,
    "rates": {
-    "top": 2.18
+    "top": 2.17
    }
   },
   {
@@ -979,26 +979,26 @@
   {
    "name": "sejuani",
    "main": "jungle",
-   "rate": 2.13,
+   "rate": 2.14,
    "rates": {
-    "jungle": 2.13
+    "jungle": 2.14
    }
   },
   {
    "name": "senna",
    "main": "support",
-   "rate": 5.11,
+   "rate": 5.13,
    "rates": {
     "adc": 0.73,
-    "support": 5.11
+    "support": 5.13
    }
   },
   {
    "name": "seraphine",
    "main": "support",
-   "rate": 11.38,
+   "rate": 11.36,
    "rates": {
-    "support": 11.38
+    "support": 11.36
    }
   },
   {
@@ -1015,7 +1015,7 @@
    "rate": 2.79,
    "rates": {
     "jungle": 2.79,
-    "support": 1.19
+    "support": 1.21
    }
   },
   {
@@ -1030,9 +1030,9 @@
   {
    "name": "shyvana",
    "main": "jungle",
-   "rate": 7.19,
+   "rate": 7.17,
    "rates": {
-    "jungle": 7.19
+    "jungle": 7.17
    }
   },
   {
@@ -1046,36 +1046,36 @@
   {
    "name": "sion",
    "main": "jungle",
-   "rate": 12.03,
+   "rate": 11.82,
    "rates": {
     "top": 3.95,
-    "jungle": 12.03,
+    "jungle": 11.82,
     "mid": 2.11
    }
   },
   {
    "name": "sivir",
    "main": "adc",
-   "rate": 4.57,
+   "rate": 4.55,
    "rates": {
-    "adc": 4.57
+    "adc": 4.55
    }
   },
   {
    "name": "skarner",
    "main": "jungle",
-   "rate": 1.43,
+   "rate": 1.42,
    "rates": {
-    "jungle": 1.43
+    "jungle": 1.42
    }
   },
   {
    "name": "smolder",
    "main": "adc",
-   "rate": 7.23,
+   "rate": 7.24,
    "rates": {
-    "mid": 0.6,
-    "adc": 7.23
+    "mid": 0.59,
+    "adc": 7.24
    }
   },
   {
@@ -1089,47 +1089,47 @@
   {
    "name": "soraka",
    "main": "support",
-   "rate": 1.67,
+   "rate": 1.66,
    "rates": {
-    "support": 1.67
+    "support": 1.66
    }
   },
   {
    "name": "swain",
    "main": "support",
-   "rate": 5.62,
+   "rate": 5.59,
    "rates": {
     "top": 0.79,
-    "mid": 1.03,
-    "adc": 1.89,
-    "support": 5.62
+    "mid": 1.04,
+    "adc": 1.88,
+    "support": 5.59
    }
   },
   {
    "name": "sylas",
    "main": "jungle",
-   "rate": 5.04,
+   "rate": 5.05,
    "rates": {
-    "jungle": 5.04,
-    "mid": 4.91,
-    "support": 0.92
+    "jungle": 5.05,
+    "mid": 4.9,
+    "support": 0.94
    }
   },
   {
    "name": "syndra",
    "main": "mid",
-   "rate": 5.6,
+   "rate": 5.59,
    "rates": {
-    "mid": 5.6
+    "mid": 5.59
    }
   },
   {
    "name": "tahmkench",
    "main": "support",
-   "rate": 3.95,
+   "rate": 3.97,
    "rates": {
-    "top": 1.02,
-    "support": 3.95
+    "top": 1.03,
+    "support": 3.97
    }
   },
   {
@@ -1138,15 +1138,15 @@
    "rate": 1.65,
    "rates": {
     "jungle": 1.65,
-    "mid": 1.5
+    "mid": 1.49
    }
   },
   {
    "name": "talon",
    "main": "jungle",
-   "rate": 4.82,
+   "rate": 4.83,
    "rates": {
-    "jungle": 4.82,
+    "jungle": 4.83,
     "mid": 0.91
    }
   },
@@ -1164,16 +1164,16 @@
    "rate": 3.81,
    "rates": {
     "top": 3.81,
-    "jungle": 1.07,
+    "jungle": 1.06,
     "support": 0.91
    }
   },
   {
    "name": "thresh",
    "main": "support",
-   "rate": 10.3,
+   "rate": 10.32,
    "rates": {
-    "support": 10.3
+    "support": 10.32
    }
   },
   {
@@ -1187,35 +1187,35 @@
   {
    "name": "trundle",
    "main": "top",
-   "rate": 1.5,
+   "rate": 1.51,
    "rates": {
-    "top": 1.5,
+    "top": 1.51,
     "jungle": 1.1
    }
   },
   {
    "name": "tryndamere",
    "main": "top",
-   "rate": 2.97,
+   "rate": 2.99,
    "rates": {
-    "top": 2.97,
-    "jungle": 0.77
+    "top": 2.99,
+    "jungle": 0.78
    }
   },
   {
    "name": "twistedfate",
    "main": "mid",
-   "rate": 4.62,
+   "rate": 4.64,
    "rates": {
-    "mid": 4.62
+    "mid": 4.64
    }
   },
   {
    "name": "twitch",
    "main": "adc",
-   "rate": 2.66,
+   "rate": 2.64,
    "rates": {
-    "adc": 2.66
+    "adc": 2.64
    }
   },
   {
@@ -1230,175 +1230,175 @@
   {
    "name": "urgot",
    "main": "top",
-   "rate": 3.44,
+   "rate": 3.42,
    "rates": {
-    "top": 3.44
+    "top": 3.42
    }
   },
   {
    "name": "varus",
    "main": "adc",
-   "rate": 8.66,
+   "rate": 8.94,
    "rates": {
-    "adc": 8.66
+    "adc": 8.94
    }
   },
   {
    "name": "vayne",
    "main": "adc",
-   "rate": 2.2,
+   "rate": 2.21,
    "rates": {
-    "top": 1.6,
-    "adc": 2.2
+    "top": 1.61,
+    "adc": 2.21
    }
   },
   {
    "name": "veigar",
    "main": "mid",
-   "rate": 6.43,
+   "rate": 6.45,
    "rates": {
-    "mid": 6.43,
-    "adc": 2.79,
+    "mid": 6.45,
+    "adc": 2.77,
     "support": 0.8
    }
   },
   {
    "name": "velkoz",
    "main": "support",
-   "rate": 3.8,
+   "rate": 3.76,
    "rates": {
-    "mid": 1.18,
+    "mid": 1.17,
     "adc": 0.83,
-    "support": 3.8
+    "support": 3.76
    }
   },
   {
    "name": "vex",
    "main": "mid",
-   "rate": 4.67,
+   "rate": 4.72,
    "rates": {
-    "mid": 4.67
+    "mid": 4.72
    }
   },
   {
    "name": "vi",
    "main": "jungle",
-   "rate": 5.47,
+   "rate": 5.46,
    "rates": {
-    "jungle": 5.47
+    "jungle": 5.46
    }
   },
   {
    "name": "viego",
    "main": "jungle",
-   "rate": 8.91,
+   "rate": 8.92,
    "rates": {
-    "jungle": 8.91
+    "jungle": 8.92
    }
   },
   {
    "name": "viktor",
    "main": "mid",
-   "rate": 8.1,
+   "rate": 8.03,
    "rates": {
-    "mid": 8.1,
-    "adc": 1.12
+    "mid": 8.03,
+    "adc": 1.11
    }
   },
   {
    "name": "vladimir",
    "main": "mid",
-   "rate": 2.15,
+   "rate": 2.16,
    "rates": {
     "top": 0.5,
-    "mid": 2.15
+    "mid": 2.16
    }
   },
   {
    "name": "volibear",
    "main": "top",
-   "rate": 3.57,
+   "rate": 3.59,
    "rates": {
-    "top": 3.57,
+    "top": 3.59,
     "jungle": 1.55
    }
   },
   {
    "name": "warwick",
    "main": "jungle",
-   "rate": 4.19,
+   "rate": 4.21,
    "rates": {
     "top": 1.19,
-    "jungle": 4.19
+    "jungle": 4.21
    }
   },
   {
    "name": "xayah",
    "main": "adc",
-   "rate": 5.39,
+   "rate": 5.35,
    "rates": {
-    "adc": 5.39
+    "adc": 5.35
    }
   },
   {
    "name": "xerath",
    "main": "mid",
-   "rate": 4.1,
+   "rate": 4.11,
    "rates": {
-    "mid": 4.1,
-    "support": 3.63
+    "mid": 4.11,
+    "support": 3.65
    }
   },
   {
    "name": "xinzhao",
    "main": "jungle",
-   "rate": 2.92,
+   "rate": 2.94,
    "rates": {
-    "jungle": 2.92
+    "jungle": 2.94
    }
   },
   {
    "name": "yasuo",
    "main": "mid",
-   "rate": 6.23,
+   "rate": 6.25,
    "rates": {
-    "top": 1.57,
-    "mid": 6.23,
-    "adc": 1.7
+    "top": 1.58,
+    "mid": 6.25,
+    "adc": 1.71
    }
   },
   {
    "name": "yone",
    "main": "mid",
-   "rate": 12.69,
+   "rate": 12.68,
    "rates": {
-    "top": 7.95,
-    "mid": 12.69
+    "top": 7.97,
+    "mid": 12.68
    }
   },
   {
    "name": "yorick",
    "main": "top",
-   "rate": 7.26,
+   "rate": 7.2,
    "rates": {
-    "top": 7.26,
-    "mid": 0.69
+    "top": 7.2,
+    "mid": 0.7
    }
   },
   {
    "name": "yunara",
    "main": "adc",
-   "rate": 13.18,
+   "rate": 13.13,
    "rates": {
-    "adc": 13.18
+    "adc": 13.13
    }
   },
   {
    "name": "yuumi",
    "main": "support",
-   "rate": 4.41,
+   "rate": 4.44,
    "rates": {
-    "support": 4.41
+    "support": 4.44
    }
   },
   {
@@ -1407,41 +1407,41 @@
    "rate": 2.99,
    "rates": {
     "top": 2.99,
-    "jungle": 1.51
+    "jungle": 1.52
    }
   },
   {
    "name": "zac",
    "main": "jungle",
-   "rate": 1.87,
+   "rate": 1.86,
    "rates": {
-    "jungle": 1.87
+    "jungle": 1.86
    }
   },
   {
    "name": "zed",
    "main": "mid",
-   "rate": 4.81,
+   "rate": 4.8,
    "rates": {
     "jungle": 1.05,
-    "mid": 4.81
+    "mid": 4.8
    }
   },
   {
    "name": "zeri",
    "main": "adc",
-   "rate": 6.1,
+   "rate": 6.21,
    "rates": {
-    "adc": 6.1
+    "adc": 6.21
    }
   },
   {
    "name": "ziggs",
    "main": "adc",
-   "rate": 4.14,
+   "rate": 4.15,
    "rates": {
-    "mid": 0.78,
-    "adc": 4.14
+    "mid": 0.77,
+    "adc": 4.15
    }
   },
   {
@@ -1463,9 +1463,9 @@
   {
    "name": "zyra",
    "main": "jungle",
-   "rate": 5.24,
+   "rate": 5.25,
    "rates": {
-    "jungle": 5.24,
+    "jungle": 5.25,
     "support": 5.16
    }
   }
